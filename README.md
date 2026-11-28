@@ -24,9 +24,9 @@
 
 无名缓存为 HANBOT 准备的英雄合集。进游戏后只打开当前英雄，其他英雄不会一起载入。
 
-菜单仍是无名缓存合集：连招、骚扰、清线、逃跑、预判、目标选择、绘制和调试放在一起。半自动大招默认鼠标后侧键。连招、骚扰、清线和逃跑跟着走砍，不画在热键面板上。
+菜单仍是无名缓存合集：连招、骚扰、清线、逃跑、预判、目标选择、绘制和调试放在一起。半自动大招默认鼠标后侧键。
 
-- 热键面板默认打开。技能范围默认关闭，范围圈默认彩虹。
+- 技能范围默认关闭，范围圈默认彩虹。
 - 击杀次数记在脚边，检测距离可以自己调。
 - 野怪、植物、防御塔、兵线、宠物和中立单位共用一张表，每个英雄不用再单独扫描。
 - 走砍、预判、选人和伤害使用 HANBOT 官方模块。
@@ -52,9 +52,9 @@ Telegram：[@WMAIO666](https://t.me/WMAIO666)
 
 A HANBOT champion collection by 无名缓存. In game it opens only the champion you are playing. The others stay unloaded.
 
-The menu is the 无名缓存 collection: combo, harass, clear, flee, prediction, target selection, drawings, and debug live in one place. Semi-auto ultimates default to the back mouse button. Combo, harass, clear, and flee stay with the orbwalker and are not drawn on the key panel.
+The menu is the 无名缓存 collection: combo, harass, clear, flee, prediction, target selection, drawings, and debug live in one place. Semi-auto ultimates default to the back mouse button.
 
-- The key panel is on by default. Spell ranges are off, and the range style is rainbow.
+- Spell ranges are off by default, and the range style is rainbow.
 - Kills are counted at the target's feet. The detection distance is adjustable.
 - Jungle monsters, plants, turrets, lane minions, pets, and neutral units share one table, so each champion does not scan them again.
 - Orbwalking, prediction, target selection, and damage use the official HANBOT modules.
