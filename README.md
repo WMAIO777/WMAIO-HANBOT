@@ -26,6 +26,7 @@
 
 菜单仍是无名缓存合集：连招、骚扰、清线、逃跑、预判、目标选择、绘制和调试放在一起。半自动大招默认鼠标后侧键。
 
+- 左下角自绘热键面板默认打开，只放这个英雄自己的半自动键。按住显示开，没按显示关，冷却中显示剩余秒数。
 - 技能范围默认关闭，范围圈默认彩虹。
 - 击杀次数记在脚边，检测距离可以自己调。
 - 野怪、植物、防御塔、兵线、宠物和中立单位共用一张表，每个英雄不用再单独扫描。
@@ -54,6 +55,7 @@ A HANBOT champion collection by 无名缓存. In game it opens only the champion
 
 The menu is the 无名缓存 collection: combo, harass, clear, flee, prediction, target selection, drawings, and debug live in one place. Semi-auto ultimates default to the back mouse button.
 
+- The self-drawn key panel sits at the bottom left and is on by default. It lists only that champion's semi-auto keys: 开 while held, 关 when idle, and the remaining seconds while the spell is on cooldown.
 - Spell ranges are off by default, and the range style is rainbow.
 - Kills are counted at the target's feet. The detection distance is adjustable.
 - Jungle monsters, plants, turrets, lane minions, pets, and neutral units share one table, so each champion does not scan them again.
