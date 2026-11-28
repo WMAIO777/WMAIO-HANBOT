@@ -4,6 +4,7 @@
 local ID = header.id
 
 local HEROES = {
+  Jhin = true,
 }
 
 if not player or not HEROES[player.charName] then
