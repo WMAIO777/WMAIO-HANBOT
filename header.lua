@@ -4,6 +4,7 @@
 local isCN = hanbot and hanbot.language == 1
 
 local champs = {
+  Jhin = true,
 }
 
 return {
@@ -21,6 +22,9 @@ return {
     "core/kill_count",
     "core/roster",
     "core/units",
+    "heroes/Jhin/draw",
+    "heroes/Jhin/logic",
+    "heroes/Jhin/menu",
   },
   resources = {
     "icons/debug_q.png",
