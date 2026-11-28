@@ -5,9 +5,6 @@ local T = Menu.T
 
 local function bind(node, id, text, key)
   node:keybind(id, text, key, nil)
-  if node[id] and node[id].permashow then
-    node[id]:permashow(false)
-  end
 end
 
 Menu:menu("combo", T("连招", "Combo"))
