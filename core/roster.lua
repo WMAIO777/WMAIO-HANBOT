@@ -4,6 +4,7 @@
 local M = {}
 
 local LIST = {
+  { id = "Jhin", cn = "戏命师" },
 }
 
 local S = { menu = nil }
