@@ -185,34 +185,7 @@ return {{
 
 
 def main() -> None:
-    assemble = DST / "tools" / "assemble.py"
-    if assemble.exists():
-        assemble.unlink()
-    hero_root = DST / "heroes"
-    if hero_root.exists():
-        shutil.rmtree(hero_root)
-    pairs: list[tuple[str, str]] = []
-    shutil.copy2(SRC_MENU, DST / "menu.lua")
-    src_hash = hashlib.md5(SRC_MENU.read_bytes()).hexdigest()
-    dst_hash = hashlib.md5((DST / "menu.lua").read_bytes()).hexdigest()
-    if src_hash != dst_hash:
-        raise SystemExit("menu.lua was not copied byte for byte")
-    if SRC_ICON.is_file():
-        shutil.copy2(SRC_ICON, DST / "menu_icon.png")
-    icon_dst = DST / "icons"
-    if icon_dst.exists():
-        shutil.rmtree(icon_dst)
-    icon_dst.mkdir(parents=True, exist_ok=True)
-    for name in KEEP_ICONS:
-        src = SRC_ICONS / name
-        if not src.is_file():
-            raise SystemExit(f"menu icon missing: {src}")
-        shutil.copy2(src, icon_dst / name)
-    write_roster(pairs)
-    write_main(pairs)
-    lua_n, png_n = write_header(pairs)
-    # header.lua itself is not in the shard count.
-    print(f"heroes={len(pairs)} lua={lua_n + 1} png={png_n} menu={dst_hash}")
+    raise SystemExit("heroes are written by hand; this generator no longer rebuilds the collection")
 
 
 if __name__ == "__main__":
